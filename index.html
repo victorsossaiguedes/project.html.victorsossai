@@ -4,7 +4,167 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Clube de Regatas do Flamengo</title>
-    <link rel="stylesheet" href="style.css">
+    <style>
+        /* ==================== ESTILOS CSS UNIFICADOS ==================== */
+        
+        /* Reset básico de estilos */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #121212;
+            color: #ffffff;
+        }
+
+        /* Navbar / Cabeçalho */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #000000;
+            border-bottom: 4px solid #c00c14; /* Vermelho Flamengo */
+        }
+
+        .navbar .logo {
+            font-size: 24px;
+            font-weight: bold;
+            color: #c00c14;
+            letter-spacing: 2px;
+        }
+
+        .navbar nav ul {
+            display: flex;
+            list-style: none;
+        }
+
+        .navbar nav ul li {
+            margin-left: 20px;
+        }
+
+        .navbar nav ul li a {
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .navbar nav ul li a:hover {
+            color: #c00c14;
+        }
+
+        /* Seção Hero (Banner Principal) */
+        .hero-section {
+            height: 60vh;
+            background: linear-gradient(135deg, #000000 40%, #c00c14 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 0 20px;
+        }
+
+        .hero-content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero-content p {
+            font-size: 18px;
+            margin-bottom: 30px;
+            color: #cccccc;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            padding: 12px 30px;
+            background-color: #c00c14;
+            color: #ffffff;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+
+        .btn-primary:hover {
+            background-color: #900a0f;
+        }
+
+        /* Seção de Títulos */
+        .titles-section {
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .titles-section h2 {
+            font-size: 32px;
+            margin-bottom: 40px;
+            position: relative;
+            display: inline-block;
+        }
+
+        .titles-section h2::after {
+            content: '';
+            display: block;
+            width: 50%;
+            height: 4px;
+            background-color: #c00c14;
+            margin: 10px auto 0 auto;
+        }
+
+        .cards-container {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #1e1e1e;
+            border: 1px solid #333;
+            border-radius: 8px;
+            padding: 30px;
+            width: 280px;
+            transition: transform 0.3s, border-color 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #c00c14;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .card .number {
+            font-size: 48px;
+            font-weight: bold;
+            color: #c00c14;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: #aaa;
+            font-size: 14px;
+        }
+
+        /* Rodapé */
+        footer {
+            background-color: #000000;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+            color: #666;
+            border-top: 1px solid #222;
+        }
+    </style>
 </head>
 <body>
 
@@ -13,7 +173,6 @@
         <nav>
             <ul>
                 <li><a href="#home">Início</a></li>
-                <li><a href="#historia">História</a></li>
                 <li><a href="#titulos">Títulos</a></li>
             </ul>
         </nav>
@@ -23,7 +182,7 @@
         <div class="hero-content">
             <h1>Uma Nação Inteira Joga Junto</h1>
             <p>Seja bem-vindo ao espaço digital do Mengão. História, paixão e glórias eternas.</p>
-            <a href="#historia" class="btn-primary">Conheça a História</a>
+            <a href="#titulos" class="btn-primary">Ver Conquistas</a>
         </div>
     </section>
 
@@ -54,6 +213,3 @@
 
 </body>
 </html>
-
-
-
